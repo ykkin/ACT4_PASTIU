@@ -1,0 +1,9 @@
+Hugging Face. (n.d.). dair-ai/emotion. Hugging Face Datasets. https://huggingface.co/datasets/dair-ai/emotion
+
+Hugging Face. (n.d.). BERT. Hugging Face Transformers Documentation. https://huggingface.co/docs/transformers/en/model_doc/bert
+
+Hugging Face. (n.d.). Causal language modeling. Hugging Face Transformers Documentation. https://huggingface.co/docs/transformers/en/tasks/language_modeling
+
+Goodfellow, I. J., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., & Bengio, Y. (2014). Generative adversarial networks. arXiv. https://arxiv.org/abs/1406.2661
+
+Yu, L., Zhang, W., Wang, J., & Yu, Y. (2017). SeqGAN: Sequence generative adversarial nets with policy gradient. arXiv. https://arxiv.org/abs/1609.05473

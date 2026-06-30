@@ -1,0 +1,4 @@
+Model Variant,Primary Metric (Precision / Recall / F1),Generative Quality Metric (BLEU / ROUGE / Perplexity),Training Time per Epoch,Key Observations / Constraints
+BERT Variant,"Precision=0.5583, Recall=0.6825, F1=0.5958",N/A (Classification Task),1212.38 seconds,"Strong for classification and semantic representation, but not designed for text generation."
+GPT Variant,N/A (Generative Task),"Perplexity=64.3297, BLEU=8.4557, ROUGE-L=0.2132",1053.71 seconds,"Best suited for autoregressive text generation, but may have low BLEU/ROUGE because valid generated text may not exactly match references."
+Text-GAN Variant,"Disc Acc=1.0000, Precision=1.0000, Recall=1.0000, F1=1.0000","BLEU=0.1090, ROUGE-L=0.0073",6.17 seconds,"Lightweight GAN can learn real-vs-fake patterns, but generated text is usually weaker because GANs struggle with discrete word tokens."
